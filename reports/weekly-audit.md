@@ -3,11 +3,11 @@
 Produced by `scripts/weekly_audit.py` from the scheduled maintenance workflow.
 Everything below was executed in this run; nothing is carried over from a previous one.
 
-- Run (UTC): 2026-11-16T15:56:24Z
+- Run (UTC): 2026-11-23T18:20:03Z
 - `promtool` release in use: `v3.16.0`
 - `promtool check rules`: **success**
 - Generated rule files checked: 6
-- Test suite: 148 passed in 3.31s
+- Test suite: 148 passed in 4.15s
 - Coverage of `sloctl/`: 89%
 
 ## Upstream versions
