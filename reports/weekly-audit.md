@@ -3,7 +3,7 @@
 Produced by `scripts/weekly_audit.py` from the scheduled maintenance workflow.
 Everything below was executed in this run; nothing is carried over from a previous one.
 
-- Run (UTC): 2026-11-30T19:24:11Z
+- Run (UTC): 2026-12-07T19:48:00Z
 - `promtool` release in use: `v3.16.0`
 - `promtool check rules`: **success**
 - Generated rule files checked: 6
