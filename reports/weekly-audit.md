@@ -3,18 +3,18 @@
 Produced by `scripts/weekly_audit.py` from the scheduled maintenance workflow.
 Everything below was executed in this run; nothing is carried over from a previous one.
 
-- Run (UTC): 2026-12-07T19:48:00Z
-- `promtool` release in use: `v3.16.0`
+- Run (UTC): 2026-12-15T01:58:59Z
+- `promtool` release in use: `v3.17.0`
 - `promtool check rules`: **success**
 - Generated rule files checked: 6
-- Test suite: 148 passed in 2.74s
+- Test suite: 148 passed in 3.55s
 - Coverage of `sloctl/`: 89%
 
 ## Upstream versions
 
 | Component | Version |
 | --- | --- |
-| Prometheus | `v3.16.0` |
+| Prometheus | `v3.17.0` |
 | Alertmanager | `v0.35.1` |
 
 ## promtool output
