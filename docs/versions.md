@@ -12,8 +12,8 @@ production.
 
 | Component | Latest release | Released | Last checked | Release notes |
 | --- | --- | --- | --- | --- |
-| Prometheus | `v3.17.0` | 2026-12-11 | 2026-12-15 | [prometheus/prometheus](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) |
-| Alertmanager | `v0.35.1` | 2026-11-24 | 2026-12-15 | [prometheus/alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.1) |
+| Prometheus | `v3.17.0` | 2026-12-11 | 2026-12-21 | [prometheus/prometheus](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) |
+| Alertmanager | `v0.35.1` | 2026-11-24 | 2026-12-21 | [prometheus/alertmanager](https://github.com/prometheus/alertmanager/releases/tag/v0.35.1) |
 
 <!-- versions:end -->
 
